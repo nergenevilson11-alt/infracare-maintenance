@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "InfraCare",
+    "slug": "infracare",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "package": "com.infracare.app"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b2f05d7d-27da-4809-862f-e9591d8cf585"
+      }
+    }
+  }
+}
